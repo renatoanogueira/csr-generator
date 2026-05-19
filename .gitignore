@@ -1,0 +1,6 @@
+*.key
+*.csr
+*.pem
+*.p12
+*.pfx
+*.der
